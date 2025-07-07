@@ -49,8 +49,18 @@ model: # Specify a particular AI model to use (e.g., gpt-4.1).
 provider: # Specify the AI provider (e.g., OpenAI).
 systemPrompt: # Replace the default system instructions with your own.
 icon: # Add a custom icon to your prompt.
+
+# Below are only available for version after v1.3.0
+omitOriginal: # true or false (Default: false) Enable to make LLM not responding the original text when you are not going to rewrite the text and extend it.
+behavior: # Options: insert-first, insert-last, replace
 ---
 ```
+
+### Behavior
+
+- `replace` (Default) Replace the original text with LLM response.
+- `insert-first` Insert the text **before** the original.
+- `insert-last` Insert the text **AFTER** the original.
 
 #### **Customizing Icons**
 
