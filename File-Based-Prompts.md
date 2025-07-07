@@ -48,9 +48,9 @@ disabled: # Set to "true" to hide this prompt from the list.
 model: # Specify a particular AI model to use (e.g., gpt-4.1).
 provider: # Specify the AI provider (e.g., OpenAI).
 systemPrompt: # Replace the default system instructions with your own.
-icon: # Add a custom icon to your prompt.
 
 # Below are only available for version after v1.3.0
+icon: # Add a custom icon to your prompt.
 omitOriginal: # true or false (Default: false) Enable to make LLM not responding the original text when you are not going to rewrite the text and extend it.
 behavior: # Options: insert-first, insert-last, replace
 ---
